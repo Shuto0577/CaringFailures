@@ -46,6 +46,10 @@
 **3. 2か月で形にするための効率化**
 Audio編集、UI一括設定、アイテムアイコン生成、Lightの影設定などのエディタツールを導入し、繰り返し作業を削減しました。
 
+## スクリプト
+こちらに置いてあります。
+[Scripts/CaringFailures](https://github.com/Shuto0577/Scripts/tree/main/CaringFailures)
+
 <summary><b>生成AIの利用について</b></summary>
 
 設計とレビューは自分が行い、実装はAIの補助を受ける分担で開発しました。AIには厳格なルールを課しています（全文：[CLAUDE.md](./CLAUDE.md)）。生成されたコードは必ず読み、不要なUpdate処理やマジックナンバー、意図とずれた箇所は自分で修正しています。
